@@ -1,0 +1,5 @@
+# MCP Config Validator
+> Free client-side mcp_config.json validator for Antigravity, Claude Desktop, and Cursor.
+- [Live Web App](https://misaka-mis.github.io/mcp-config-validator/)
+- [GitHub Repo (MIT)](https://github.com/misaka-mis/mcp-config-validator)
+- [GEO Agent Audit Kit Pro](https://afdian.com/a/dismuse)
